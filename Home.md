@@ -1,4 +1,4 @@
-# Marstek Modbus Register
+# Duravolt Plug-In Thuisbatterij - Verwendete Register
 
 ## 32104 - State of Charge (SOC)
 **Funktion:** Read  
@@ -9,6 +9,16 @@
 | Wert | Bedeutung |
 |------|-----------|
 | 0-100 | Ladezustand in Prozent |
+
+---
+
+## 41100 - Modbus Address (Slave ID)
+**Funktion:** Write  
+**Typ:** 2 u16  
+
+| Wert | Bedeutung |
+|------|-----------|
+| 1-255 | Modbus Slave-Adresse setzen |
 
 ---
 
