@@ -1,4 +1,4 @@
-# Duravolt Plug-In Thuisbatterij - Verwendete Register
+# Marstek Venus Modbus Register
 
 ## 32104 - State of Charge (SOC)
 **Funktion:** Read  
